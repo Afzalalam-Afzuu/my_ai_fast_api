@@ -1,0 +1,23 @@
+
+
+[Ubantu] = python3 -m venv venv
+
+[Windows] = python -m venv venv                            
+>> .\venv\Scripts\Activate.ps1
+
+source venv/bin/activate
+python -m pip install --upgrade pip
+
+pip install fastapi
+pip install uvicorn
+uvicorn main:app --reload --port 8001
+
+# For Auth
+pip install python-jose passlib[bcrypt] python-multipart
+
+
+
+ ---------------------- Git --------------------------
+ git clone https://github.com/cogniwide/SD_LMS_MIDDLEWARE.git
+ cd .\SD_LMS_MIDDLEWARE\        
+ git checkout [branch name] 
